@@ -1,0 +1,789 @@
+/********** Template CSS **********/
+/*** Spinner ***/
+#spinner {
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .5s ease-out, visibility 0s linear .5s;
+    z-index: 99999;
+}
+
+#spinner.show {
+    transition: opacity .5s ease-out, visibility 0s linear 0s;
+    visibility: visible;
+    opacity: 1;
+}
+
+.back-to-top {
+    position: fixed;
+    display: none;
+    right: 45px;
+    bottom: 45px;
+    z-index: 99;
+}
+
+img.animated.pulse {
+    animation-duration: 5s;
+}
+
+/*** Button ***/
+.btn {
+    font-weight: 500;
+    transition: .5s;
+}
+
+.btn.btn-primary {
+    color: var(--bs-white);
+}
+
+.btn-square {
+    width: 38px;
+    height: 38px;
+}
+
+.btn-sm-square {
+    width: 32px;
+    height: 32px;
+}
+
+.btn-lg-square {
+    width: 48px;
+    height: 48px;
+}
+
+.btn-square,
+.btn-sm-square,
+.btn-lg-square {
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: normal;
+    border-radius: 50px;
+}
+
+
+/*** Navbar ***/
+.sticky-top {
+    top: -150px;
+    transition: .5s;
+}
+
+.navbar {
+    padding: 11px 0 !important;
+    height: 85px;
+}
+
+.navbar .navbar-nav .nav-link {
+    margin-right: 45px;
+    padding: 0;
+    color: var(--bs-dark);
+    font-weight: 500;
+    transition: .5s;
+    outline: none;
+}
+
+.navbar .navbar-nav .nav-link:hover,
+.navbar .navbar-nav .nav-link.active {
+    color: var(--bs-white);
+}
+
+.navbar .dropdown-toggle::after {
+    border: none;
+    content: "\f107";
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    vertical-align: middle;
+    margin-left: 8px;
+}
+
+@media (max-width: 991.98px) {
+    .navbar .navbar-nav {
+        padding: 0 15px;
+        background: var(--bs-primary);
+    }
+
+    .navbar .navbar-nav .nav-link  {
+        margin-right: 0;
+        padding: 10px 0;
+    }
+}
+
+@media (min-width: 992px) {
+    .navbar .nav-item .dropdown-menu {
+        display: block;
+        border: none;
+        margin-top: 0;
+        top: 150%;
+        opacity: 0;
+        visibility: hidden;
+        transition: .5s;
+    }
+
+    .navbar .nav-item:hover .dropdown-menu {
+        top: 100%;
+        visibility: visible;
+        transition: .5s;
+        opacity: 1;
+    }
+}
+
+
+/*** Hero Header ***/
+.hero-header {
+    position: relative;
+    margin-top: -85px;
+    padding-top: 12rem;
+    padding-bottom: 6rem;
+    background: url(../img/bg.png) center center no-repeat;
+    background-size: cover;
+}
+
+.hero-header::before {
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: rgba(255, 255, 255, .1);
+    clip-path: polygon(66% 0, 100% 0, 100% 100%, 33% 100%);
+}
+
+.hero-header .container {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-header .breadcrumb-item+.breadcrumb-item::before {
+    color: var(--bs-light);
+}
+
+
+/*** Feature ***/
+.feature-item::before {
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: rgba(255, 255, 255, .1);
+    clip-path: polygon(66% 0, 100% 0, 100% 100%, 33% 100%);
+}
+
+.feature-item .border {
+    position: relative;
+    border-color: rgba(255, 255, 255, .2) !important;
+    z-index: 1;
+}
+
+
+/*** Deal ***/
+.deal {
+    position: relative;
+    background: url(../img/bg.png) center center no-repeat;
+    background-size: cover;
+}
+
+.deal::before {
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: rgba(255, 255, 255, .1);
+    clip-path: polygon(66% 0, 100% 0, 100% 100%, 33% 100%);
+}
+
+.deal .bg-white {
+    position: relative;
+    z-index: 1;
+}
+
+.deal .cdt span {
+    display: block;
+    font-size: 16px;
+    font-style: italic;
+    font-weight: 200;
+    text-transform: capitalize;
+}
+
+
+/*** How To Use ***/
+.how-to-use {
+    position: relative;
+    background: url(../img/bg.png) center center no-repeat;
+    background-size: cover;
+}
+
+.how-to-use::before {
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: rgba(255, 255, 255, .1);
+    clip-path: polygon(66% 0, 100% 0, 100% 100%, 33% 100%);
+}
+
+.how-to-use .container {
+    position: relative;
+    z-index: 1;
+}
+
+.how-to-use .border {
+    border-color: rgba(255, 255, 255, .2) !important;
+}
+
+
+/*** Product ***/
+.product-item {
+    transition: .1s;
+}
+
+.product-item:hover {
+    border-width: 0 !important;
+    box-shadow: 0 0 35px rgba(144, 188, 121, .25);
+}
+
+.product-item:hover a.btn {
+    color: var(--bs-white);
+    background: var(--bs-primary);
+}
+
+
+/*** Testimonial ***/
+.testimonial {
+    position: relative;
+    background: url(../img/bg.png) center center no-repeat;
+    background-size: cover;
+}
+
+.testimonial::before {
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: rgba(255, 255, 255, .1);
+    clip-path: polygon(66% 0, 100% 0, 100% 100%, 33% 100%);
+}
+
+.testimonial .testimonial-carousel {
+    position: relative;
+    z-index: 1;
+}
+
+.testimonial-carousel .owl-item img {
+    width: 120px;
+    height: 120px;
+    border-color: rgba(255, 255, 255, .2) !important;
+    margin: 0 auto 20px auto;
+    border-radius: 100px;
+}
+
+.testimonial-carousel .owl-dots {
+    margin-top: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.testimonial-carousel .owl-dot {
+    position: relative;
+    display: inline-block;
+    margin: 0 5px;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: 3px solid rgba(255, 255, 255, .2);
+    border-radius: 30px;
+    transition: .5s;
+}
+
+.testimonial-carousel .owl-dot.active {
+    background: var(--bs-dark);
+}
+
+
+/*** Blog ***/
+.blog-item {
+    transition: .1s;
+}
+
+.blog-item:hover {
+    border-width: 0 !important;
+    box-shadow: 0 0 35px rgba(144, 188, 121, .25);
+}
+
+.blog-item:hover a.btn {
+    color: var(--bs-white);
+    background: var(--bs-primary);
+}
+
+
+/*** Contact ***/
+.contact-info-item::before {
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: rgba(255, 255, 255, .1);
+    clip-path: polygon(66% 0, 100% 0, 100% 100%, 33% 100%);
+}
+
+.contact-info-item .border {
+    position: relative;
+    border-color: rgba(255, 255, 255, .2) !important;
+    z-index: 1;
+}
+
+
+/*** Newsletter ***/
+.newsletter {
+    position: relative;
+    background: url(../img/bg.png) center center no-repeat;
+    background-size: cover;
+}
+
+.newsletter::before {
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: rgba(255, 255, 255, .1);
+    clip-path: polygon(66% 0, 100% 0, 100% 100%, 33% 100%);
+}
+
+.newsletter .container {
+    position: relative;
+    z-index: 1;
+}
+
+.newsletter .form-control {
+    background: rgba(255, 255, 255, .3);
+}
+
+
+/*** Footer ***/
+.footer .btn.btn-link {
+    display: block;
+    margin-bottom: 10px;
+    padding: 0;
+    text-align: left;
+    color: var(--bs-body);
+    font-weight: normal;
+    transition: .3s;
+}
+
+.footer .btn.btn-link:hover {
+    color: var(--bs-primary);
+}
+
+.footer .btn.btn-link::before {
+    position: relative;
+    content: "\f105";
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    margin-right: 10px;
+}
+
+.footer .btn.btn-link:hover {
+    letter-spacing: 1px;
+    box-shadow: none;
+}
+
+.footer .copyright {
+    padding: 25px 0;
+    border-top: 3px solid var(--bs-light);
+}
+
+.footer .copyright a {
+    color: var(--bs-body);
+}
+
+.footer .copyright a:hover {
+    color: var(--bs-primary);
+}
+
+.footer .footer-menu a {
+    margin-right: 15px;
+    padding-right: 15px;
+    border-right: 3px solid var(--bs-light);
+}
+
+.footer .footer-menu a:last-child {
+    margin-right: 0;
+    padding-right: 0;
+    border-right: none;
+}
+
+
+
+
+.bmi-calculator {
+  background-color: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  text-align: center;
+  width: 620px;
+  margin: 80px auto;
+  /* font-family: Arial, sans-serif; */
+  background: linear-gradient(to right, #05e90d27, #1eac0b4d);
+}
+
+.bmi-calculator h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.bmi-calculator .form-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.bmi-calculator label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.bmi-calculator input,
+.bmi-calculator select {
+  width: 100%;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+.bmi-calculator button {
+  padding: 10px 15px;
+  background-color: #0984e3;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.bmi-calculator button:hover {
+  background-color: #74b9ff;
+}
+
+.bmi-calculator #result {
+
+  margin-top: 20px;
+  font-size: 20px;
+  text-align: left;
+  color: #2d3436;
+}
+
+
+
+
+/* All styles scoped under .meal-plan */
+
+/* .meal-plan {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #ffffff;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+}
+
+.meal-plan h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.meal-plan .table-container {
+  overflow-x: auto;
+}
+
+.meal-plan-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+}
+
+.meal-plan-table th,
+.meal-plan-table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.meal-plan-table thead {
+  background-color: #28a745;
+  color: #fff;
+}
+
+.meal-plan-table tbody tr:hover {
+  background-color: #f9f9f9;
+}
+
+@media screen and (max-width: 600px) {
+  .meal-plan-table th,
+  .meal-plan-table td {
+    padding: 10px;
+  }
+
+  .meal-plan h2 {
+    font-size: 1.2em;
+  }
+} */
+
+
+
+
+/* Scoped styles for calorie counter */
+.calorie-counter {
+  font-family: Arial, sans-serif;
+  max-width: 400px;
+  margin: 40px auto;
+  background: #f4f4f4;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.calorie-counter h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.calorie-counter form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.calorie-counter input[type="text"],
+.calorie-counter input[type="number"] {
+  flex: 1 1 45%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.calorie-counter button[type="submit"],
+.reset-btn {
+  background-color: #28a745;
+  color: white;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  flex: 1 1 100%;
+}
+
+.reset-btn {
+  background-color: #dc3545;
+  margin-top: 10px;
+}
+
+.calorie-counter ul {
+  list-style: none;
+  padding: 0;
+}
+
+.calorie-counter li {
+  background: #fff;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-left: 5px solid #28a745;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.calorie-counter .delete-btn {
+  background: transparent;
+  border: none;
+  color: #dc3545;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.total {
+  text-align: center;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+
+
+
+
+
+
+.workout-widget {
+  max-width: 1700px auto;
+  margin: 2rem auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f7f9fc;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  color: #2c5032;
+}
+
+.workout-widget h1 {
+  text-align: center;
+  color: #2cb132;
+  margin-bottom: 0.25rem;
+  font-weight: 700;
+}
+
+.workout-widget .motivation {
+  text-align: center;
+  font-style: italic;
+  color: #37ae27;
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+}
+
+.workout-widget .workout-plan {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.25rem;
+}
+
+.workout-widget .day {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1rem 1.5rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.192);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: default;
+}
+
+.workout-widget .day:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgb(60, 231, 83);
+}
+
+.workout-widget .day h2 {
+  margin-top: 0;
+  color: #c0392b;
+  font-size: 1.3rem;
+  border-bottom: 2px solid #e74c3c;
+  padding-bottom: 0.25rem;
+}
+
+.workout-widget .day ul {
+  list-style-type: disc;
+  padding-left: 1.2rem;
+  margin: 0.75rem 0 0 0;
+  color: #34495e;
+  font-size: 0.95rem;
+}
+
+.workout-widget .day.current {
+  border: 2px solid #27ae60;
+  background: #dff0d8;
+  box-shadow: 0 10px 30px rgb(39 174 96 / 0.4);
+}
+
+
+
+
+
+.fat-loss-meal-plan-widget {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.fat-loss-meal-plan-widget h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+  color: #1d961d;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.fat-loss-meal-plan-widget table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.fat-loss-meal-plan-widget th,
+.fat-loss-meal-plan-widget td {
+  border: 1px solid #ddd;
+  padding: 0.8rem 1rem;
+  text-align: left;
+}
+
+.fat-loss-meal-plan-widget th {
+  background-color: #2ea73ed3;
+  color: #ffffff;
+}
+
+.fat-loss-meal-plan-widget tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.fat-loss-meal-plan-widget tr:hover {
+  background-color: #f1f1f1;
+}
+
+@media screen and (max-width: 768px) {
+  .fat-loss-meal-plan-widget table, 
+  .fat-loss-meal-plan-widget thead, 
+  .fat-loss-meal-plan-widget tbody, 
+  .fat-loss-meal-plan-widget th, 
+  .fat-loss-meal-plan-widget td, 
+  .fat-loss-meal-plan-widget tr {
+    display: block;
+  }
+
+  .fat-loss-meal-plan-widget thead {
+    display: none;
+  }
+
+  .fat-loss-meal-plan-widget tr {
+    margin-bottom: 1.5rem;
+  }
+
+  .fat-loss-meal-plan-widget td {
+    padding-left: 50%;
+    position: relative;
+  }
+
+  .fat-loss-meal-plan-widget td::before {
+    position: absolute;
+    top: 0;
+    left: 1rem;
+    width: 45%;
+    padding-right: 1rem;
+    white-space: nowrap;
+    font-weight: bold;
+    color: #333;
+  }
+
+  .fat-loss-meal-plan-widget td:nth-of-type(1)::before { content: "Day"; }
+  .fat-loss-meal-plan-widget td:nth-of-type(2)::before { content: "Breakfast"; }
+  .fat-loss-meal-plan-widget td:nth-of-type(3)::before { content: "Lunch"; }
+  .fat-loss-meal-plan-widget td:nth-of-type(4)::before { content: "Dinner"; }
+  .fat-loss-meal-plan-widget td:nth-of-type(5)::before { content: "Snacks"; }
+}

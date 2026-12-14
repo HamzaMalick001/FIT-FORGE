@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>FitForge - Fitness Website</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500&family=Poppins:wght@200;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-grow text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+
+    <!-- Navbar Start -->
+    <div class="container-fluid sticky-top">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-light p-0">
+                <a href="index.html" class="navbar-brand">
+                    <h2 class="text-white">FitForge</h2>
+                </a>
+                <button type="button" class="navbar-toggler ms-auto me-0" data-bs-toggle="collapse"
+                    data-bs-target="#navbarCollapse">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <div class="navbar-nav ms-auto">
+                        <a href="index.html" class="nav-item nav-link active">Home</a>
+                        <a href="about.html" class="nav-item nav-link">About</a>
+                        <a href="plans.html" class="nav-item nav-link">Plans</a>
+                        <div class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
+                            <div class="dropdown-menu bg-light mt-2">
+                                <a href="feature.html" class="dropdown-item">Features</a>
+                                <a href="bmical.html" class="dropdown-item">BMI Calculator</a>
+                                <a href="testimonial.html" class="dropdown-item">Testimonial</a>
+                                <a href="blog.html" class="dropdown-item">Blog Articles</a>
+                                <a href="aicoach.html" class="dropdown-item">Ai Coach</a>
+                            </div>
+                        </div>
+                       <a href="contact.html" class="nav-item nav-link">Contact</a>
+                    </div>
+                    <a href="" class="btn btn-dark py-2 px-4 d-none d-lg-inline-block">Shop Now</a>
+                </div>
+            </nav>
+        </div>
+    </div>
+    <!-- Navbar End -->
+
+
+    <!-- Hero Start -->
+    <div class="container-fluid bg-primary hero-header mb-5">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6 text-center text-lg-start">
+                    <h3 class="fw-light text-white animated slideInRight">Welcome to FitForge</h3>
+                    <h1 class="display-4 text-white animated slideInRight">Be the <span class="fw-light text-dark">BEST</span> version of yourself</h1>
+                    <p class="text-white mb-4 animated slideInRight">Let start your fitness Journey with us.</p>
+                    
+                    <a href="contact.html" class="btn btn-outline-dark py-2 px-4 animated slideInRight">Contact Us</a>
+                </div>
+                <div class="col-lg-6">
+                    <img class="img-fluid animated pulse infinite" src="img/shampoo.png" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Hero End -->
+
+
+    <!-- Feature Start -->
+    <!-- <div class="container-fluid py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 wow fadeIn" data-wow-delay="0.1s">
+                    <div class="feature-item position-relative bg-primary text-center p-3">
+                        <div class="border py-5 px-3">
+                            <i class="fa fa-leaf fa-3x text-dark mb-4"></i>
+                            <h5 class="text-white mb-0">100% Natural</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 wow fadeIn" data-wow-delay="0.3s">
+                    <div class="feature-item position-relative bg-primary text-center p-3">
+                        <div class="border py-5 px-3">
+                            <i class="fa fa-tint-slash fa-3x text-dark mb-4"></i>
+                            <h5 class="text-white mb-0">Anti Hair Fall</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 wow fadeIn" data-wow-delay="0.5s">
+                    <div class="feature-item position-relative bg-primary text-center p-3">
+                        <div class="border py-5 px-3">
+                            <i class="fa fa-times fa-3x text-dark mb-4"></i>
+                            <h5 class="text-white mb-0">Hypoallergenic</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div> -->
+    <!-- Feature End -->
+
+
+    <!-- About Start -->
+    <div class="container-fluid py-5">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6 wow fadeIn" data-wow-delay="0.1s">
+                    <img class="img-fluid animated pulse infinite" src="img/shampoo-1.png">
+                </div>
+                <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
+                    <h1 class="text-primary mb-3"><span class="fw-light text-dark">About </span>FitForge:</h1>
+                    <h3>We are providing the following plans:</h3>
+                    <h1 class="text-primary">Fat Loss:</h1>
+                    <h5>Sustainable fat-loss strategies Diet plan and workout</h5>
+                    
+                    <h1 class="text-primary ">Muscle Gain:</h1>
+                    <h5>Structured resistance training plans based on proven strength-building techniques.</h5>
+                    
+                    <h1 class="text-primary ">Body Maintenance:</h1>
+                    <h5>Programs designed to maintain your physique, health, and energy levels year-round.</h5>
+                    <br>
+
+
+                    <a class="btn btn-primary py-2 px-4" href="plans.html">Choose your plan</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- About End -->
+
+
+    <!-- Diet Start -->
+    <div class="container-fluid deal bg-primary my-5 py-5">
+        <div class="container py-5">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6 wow fadeIn" data-wow-delay="0.1s">
+                    <img class="img-fluid animated pulse infinite" src="img/shampoo-2.png">
+                </div>
+                <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
+                    <div class="bg-white text-center p-4">
+                        <div class="border p-4">
+                             <h2 class="text-primary mb-4">Meal Plans by Goal</h2>
+                            <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                            <div class="owl-carousel testimonial-carousel wow fadeIn" data-wow-delay="0.1s">
+                            <div class="testimonial-item text-center" data-dot="1">
+                            <!-- <img class="img-fluid border p-2" src="img/testimonial-1.jpg" alt=""> -->
+                            <h5 class="bg-primary mb-3">Weight loss Diet</h5>
+                            <h6>High Protein, Low Carb Meals</h6>
+                            <h7>Focus on lean meats, eggs, tofu or sweet potato.</h7>
+                            <h6>Intermittent Fasting (IF)</h6>
+                            <h7>16:8 or 14:10 methods paired with whole food nutrition.</h7>
+                            <h6>Veggie-Loaded Plates</h6>
+                            <h7>Fill half your plate with colorful, fiber-rich vegetables.</h7>
+                            <h6>Smart Snacking</h6>
+                            <h7>Greek yogurt, nuts, hummus with veggies — to control cravings.</h7>
+                            <h6>Smart Snacking</h6>
+                            <h7>Water, green tea, black coffee — ditch sugary drinks.</h7>
+                            <h6></h6>
+                            
+                        </div>
+
+
+                        <div class="testimonial-item text-center" data-dot="2">
+                            <!-- <img class="img-fluid border p-2" src="img/testimonial-2.jpg" alt=""> -->
+                             <h5 class="bg-primary mb-3">Weight Gain Diet</h5>
+                            <h6>Calorie Surplus with Quality Macros</h6>
+                            <h7>Whole grains, healthy fats (avocados, olive oil), and lean protein.</h7>
+                            <h6>5–6 Balanced Meals Daily</h6>
+                            <h7>Frequent meals to fuel recovery and growth.</h7>
+                            <h6>Post-Workout Nutrition</h6>
+                            <h7>Quick carbs (banana, rice cakes) + protein shake within 30 mins.</h7>
+                            <h6>Creatine & Whey Protein</h6>
+                            <h7>Effective supplements to aid strength and size.</h7>
+                            <h6>Sample Meal</h6>
+                            <h7>Grilled chicken + brown rice + steamed broccoli + almonds.</h7>
+                            <h6></h6>
+                            
+                            
+                        </div>
+                        <div class="testimonial-item text-center" data-dot="3">
+                            <!-- <img class="img-fluid border p-2" src="img/testimonial-3.jpg" alt=""> -->
+                             <h5 class="bg-primary mb-3">Maintenance Diet</h5>
+                            <h6>80/20 Rule</h6>
+                            <h7>Eat clean 80% of the time, enjoy treats 20%.</h7>
+                            <h6>Mindful Eating</h6>
+                            <h7>Focus on portion control, chewing well, and stopping when satisfied.</h7>
+                            <h6>Balanced Plates</h6>
+                            <h7>Include all macros: protein, healthy fats, complex carbs, and fiber.</h7>
+                            <h6>Meal Prep Friendly</h6>
+                            <h7>Cook once, eat healthy all week with easy recipes.</h7>
+                            <h6>Hydration & Sleep Focused</h6>
+                            <h7>Water + 7–9 hours sleep = vital for staying on track.</h7>
+                            <h6></h6>
+                            
+                        </div>
+                   </div>
+                   </div>
+                   </div>
+                
+                            
+
+                            <a class="btn btn-primary py-2 px-4" href="">Explore More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Deal End -->
+
+
+    <!-- Feature Start -->
+    <div class="container-fluid py-5">
+        <div class="container">
+            <div class="mx-auto text-center wow fadeIn" data-wow-delay="0.1s" style="max-width: 600px;">
+                <h1 class="text-primary mb-3"><span class="fw-light text-dark">Benefits Of </span> Fitness in our life</h1>
+                <p class="mb-5">Fitness in our lives is the ongoing practice of caring for our bodies and minds so we can live with vitality, resilience, and purpose.</p>
+            </div>
+            <div class="row g-4 align-items-center">
+                <div class="col-lg-4 wow fadeIn" data-wow-delay="0.3s">
+                    <div class="row g-5">
+                        <div class="col-12 d-flex">
+                            <div class="btn-square rounded-circle border flex-shrink-0"
+                                style="width: 80px; height: 80px;">
+                                <i class="fa fa-check fa-2x text-primary"></i>
+                            </div>
+                            <div class="ps-3">
+                                <h5>Improved Physical Health</h5>
+                                <hr class="w-25 bg-primary my-2">
+                                <span>Regular exercise strengthens the heart, boosts immunity, and reduces the risk of chronic diseases like diabetes, obesity, and hypertension.</span>
+                            </div>
+                        </div>
+                        <div class="col-12 d-flex">
+                            <div class="btn-square rounded-circle border flex-shrink-0"
+                                style="width: 80px; height: 80px;">
+                                <i class="fa fa-check fa-2x text-primary"></i>
+                            </div>
+                            <div class="ps-3">
+                                <h5>Enhanced Mental Health</h5>
+                                <hr class="w-25 bg-primary my-2">
+                                <span>Physical activity releases endorphins that reduce stress, anxiety, and depression—promoting a more positive and focused mindset.</span>
+                            </div>
+                        </div>
+                        <div class="col-12 d-flex">
+                            <div class="btn-square rounded-circle border flex-shrink-0"
+                                style="width: 80px; height: 80px;">
+                                <i class="fa fa-check fa-2x text-primary"></i>
+                            </div>
+                            <div class="ps-3">
+                                <h5> Better Sleep Quality</h5>
+                                <hr class="w-25 bg-primary my-2">
+                                <span>Staying active helps regulate sleep patterns, making it easier to fall asleep and enjoy deeper, more restful sleep.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 wow fadeIn" data-wow-delay="0.1s">
+                    <img class="img-fluid animated pulse infinite" src="img/shampoo.png">
+                </div>
+                <div class="col-lg-4 wow fadeIn" data-wow-delay="0.5s">
+                    <div class="row g-5">
+                        <div class="col-12 d-flex">
+                            <div class="btn-square rounded-circle border flex-shrink-0"
+                                style="width: 80px; height: 80px;">
+                                <i class="fa fa-check fa-2x text-primary"></i>
+                            </div>
+                            <div class="ps-3">
+                                <h5>Increased Energy Levels</h5>
+                                <hr class="w-25 bg-primary my-2">
+                                <span>Fitness improves circulation and oxygen flow, helping you feel more energized and less tired throughout the day.</span>
+                            </div>
+                        </div>
+                        <div class="col-12 d-flex">
+                            <div class="btn-square rounded-circle border flex-shrink-0"
+                                style="width: 80px; height: 80px;">
+                                <i class="fa fa-check fa-2x text-primary"></i>
+                            </div>
+                            <div class="ps-3">
+                                <h5>Stronger Muscles and Bones</h5>
+                                <hr class="w-25 bg-primary my-2">
+                                <span>Strength training and weight-bearing exercises enhance muscle mass, bone density, and overall body strength—especially important as we age.</span>
+                            </div>
+                        </div>
+                        <div class="col-12 d-flex">
+                            <div class="btn-square rounded-circle border flex-shrink-0"
+                                style="width: 80px; height: 80px;">
+                                <i class="fa fa-check fa-2x text-primary"></i>
+                            </div>
+                            <div class="ps-3">
+                                <h5>Boosted Confidence and Self-Esteem</h5>
+                                <hr class="w-25 bg-primary my-2">
+                                <span>Achieving fitness goals can lead to improved body image, greater self-confidence, and a stronger sense of personal achievement.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Feature End -->
+
+
+    <!-- How To Use Start -->
+    <div class="container-fluid how-to-use bg-primary my-5 py-5">
+        <div class="container text-white py-5">
+            <div class="mx-auto text-center wow fadeIn" data-wow-delay="0.1s" style="max-width: 600px;">
+               
+                    <div class="bmi-calculator">
+  <h1>Advanced BMI Calculator</h1>
+
+  <div class="form-group">
+    <label for="age">Age:</label>
+    <input type="number" id="age" placeholder="e.g. 25" />
+  </div>
+
+  <div class="form-group">
+    <label for="gender">Gender:</label>
+    <select id="gender">
+      <option value="">Select gender</option>
+      <option value="male">Male</option>
+      <option value="female">Female</option>
+      <option value="other">Other</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label for="height">Height (cm):</label>
+    <input type="number" id="height" placeholder="e.g. 170" />
+  </div>
+
+  <div class="form-group">
+    <label for="weight">Weight (kg):</label>
+    <input type="number" id="weight" placeholder="e.g. 65" />
+  </div>
+
+  <button onclick="calculateBMI()">Calculate BMI</button>
+  <div id="result"></div>
+
+
+
+
+
+</div>
+
+<script src="script.js"></script>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- How To Use End -->
+
+
+    <!-- Plans Start -->
+    <div class="container-fluid py-5">
+        <div class="container">
+            <div class="mx-auto text-center wow fadeIn" data-wow-delay="0.1s" style="max-width: 1000px;">
+                <h1 class="text-primary mb-3"><span class="fw-light text-dark">Choose your </span>Deit/Workout Plans</h1>
+                <p class="mb-5">"Select the plan that best fits your fitness goals to get a customized weekly guide for meals and workouts. Whether you want to lose fat, build muscle, or maintain your current physique, we've got you covered with expert-designed routines and nutrition."</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay="0.1s">
+                    <div class="product-item text-center border h-100 p-4">
+                        <img class="img-fluid mb-4" src="img/fatloss.png" alt="">
+                        <div class="mb-2">
+                        </div>
+                        <a href="fatloss.html" class="h6 d-inline-block mb-2">Fat Loss Plan</a>
+                        <br>
+                        <!-- <h5 class="text-primary mb-3">$99.99</h5> -->
+                        <a href="fatloss.html" class="btn btn-outline-primary px-3">Get full plan</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay="0.3s">
+                    <div class="product-item text-center border h-100 p-4">
+                        <img class="img-fluid mb-4" src="img/musclegain.png" alt="">
+                        <div class="mb-2">
+
+                        </div>
+                        <a href="musclegain.html" class="h6 d-inline-block mb-2">Muscle Gain Diet</a>
+                        <br>
+                        <!-- <h5 class="text-primary mb-3">$99.99</h5> -->
+                        <a href="musclegain.html" class="btn btn-outline-primary px-3">Get full plan</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay="0.5s">
+                    <div class="product-item text-center border h-100 p-4">
+                        <img class="img-fluid mb-4" src="img/maintenance.png" alt="">
+                        <div class="mb-2">
+
+                        </div>
+                        <a href="maintainplan.html" class="h6 d-inline-block mb-2">Maintenance Diet</a>
+                        <br>
+                        <a href="maintainplan.html" class="btn btn-outline-primary px-3">Get full plan</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Product End -->
+
+
+    <!-- Testimonial Start -->
+    <div class="container-fluid testimonial bg-primary my-5 py-5">
+        <div class="container text-white py-5">
+            <div class="mx-auto text-center wow fadeIn" data-wow-delay="0.1s" style="max-width: 600px;">
+                <!-- <h1 class="text-white mb-3">Fitness AI Coach</h1> -->
+                 <h1 class="text-white mb-3"><span class="fw-light text-dark">Meet your personal </span> Fitness AI Coach</h1>
+                <p class="mb-5">Your 24/7 smart training companion — get customized workouts, real-time nutrition tips, and instant support tailored just for you, anytime, anywhere.</p>
+            </div>
+
+            
+
+             <iframe
+                        src="https://www.chatbase.co/chatbot-iframe/SRO6RILJe4_EZc7hn6542"
+                        width="100%"
+                        style="height: 70%; min-height: 700px"
+                        frameborder="110"
+                    ></iframe>
+
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Testimonial End -->
+
+
+    <!-- Blog Start -->
+    <div class="container-fluid py-5">
+        <div class="container">
+            <div class="mx-auto text-center wow fadeIn" data-wow-delay="0.1s" style="max-width: 600px;">
+                <h1 class="text-primary mb-3"><span class="fw-light text-dark">From Our</span> Blog Articles</h1>
+                <p class="mb-5">Discover tips to stay motivated, build healthy habits, and maintain the mental strength needed to push through challenges.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay="0.1s">
+                    <div class="blog-item border h-100 p-4">
+                        <img class="img-fluid mb-4" src="img/blog1.jpg" alt="">
+                        <a href="https://youtu.be/fVbbUhRHlh8?si=Cmiv1twDh3c1UVgD" class="h5 lh-base d-inline-block">How Sleep Affects Your Fitness Progress</a>
+                        <p class="mb-4">Sleep plays a vital role in muscle recovery, fat loss, and overall performance. Without enough quality rest,</p>
+                        <a href="https://youtu.be/fVbbUhRHlh8?si=Cmiv1twDh3c1UVgD" class="btn btn-outline-primary px-3">Watch Now</a>
+                    </div>
+                </div>
+
+
+                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay="0.3s">
+                    <div class="blog-item border h-100 p-4">
+                        <img class="img-fluid mb-4" src="img/blog2.jpg" alt="">
+                        <a href="https://youtu.be/sOuKeVuej9E?si=O9xpIAZyXSxSKbxK" class="h5 lh-base d-inline-block">Daily Mobility Routines to Keep You Pain-Free</a>
+                        <p class="mb-4">Stiff joints and tight muscles can lead to discomfort, poor posture, and even injury. Incorporating daily mobility exercises into your routine</p>
+                        <a href="https://youtu.be/sOuKeVuej9E?si=O9xpIAZyXSxSKbxK" class="btn btn-outline-primary px-3">Watch Now</a>
+                    </div>
+                </div>
+
+
+
+                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay="0.5s">
+                    <div class="blog-item border h-100 p-4">
+                        <img class="img-fluid mb-4" src="img/blog3.jpg" alt="">
+                        <a href="https://youtu.be/0QDavkCuX9k?si=eRSuTByqRGdALtyz" class="h5 lh-base d-inline-block">Balancing Fitness with Work, Family, and Life</a>
+                        <p class="mb-4">Finding time for fitness can be challenging when you're juggling a busy schedule. Between work, family responsibilities, and personal life,</p>
+                        <a href="https://youtu.be/0QDavkCuX9k?si=eRSuTByqRGdALtyz" class="btn btn-outline-primary px-3">Watch Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Blog End -->
+
+
+    <!-- Newsletter Start -->
+    <div class="container-fluid newsletter bg-primary py-5 my-5">
+        <div class="container py-5">
+            <div class="mx-auto text-center wow fadeIn" data-wow-delay="0.1s" style="max-width: 600px;">
+                <h1 class="text-white mb-3"><span class="fw-light text-dark">Let's Subscribe</span> The Newsletter</h1>
+                <p class="text-white mb-4">Subscribe now to get 30% discount on any of our products</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-md-7 wow fadeIn" data-wow-delay="0.5s">
+                    <div class="position-relative w-100 mt-3 mb-2">
+                        <input class="form-control w-100 py-4 ps-4 pe-5" type="text" placeholder="Enter Your Email"
+                            style="height: 48px;">
+                        <button type="button" class="btn shadow-none position-absolute top-0 end-0 mt-1 me-2"><i
+                                class="fa fa-paper-plane text-white fs-4"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Newsletter End -->
+
+
+    <!-- FAQ Start -->
+         <div class="container-fluid faq-section bg-light py-5">
+            <div class="container py-5">
+                <div class="row g-5">
+                    <div class="col-lg-6 wow fadeInLeft" data-wow-delay="0.2s">
+                        <h4 class="text-primary">Some Important FAQ's</h4>
+                        <h1 class="display-4 mb-4">Common Frequently Asked Questions?</h1>
+                        <p class="mb-4">Whether your goal is to lose weight, build muscle, or maintain a healthy physique, we’re here to support you every step of the way. Below are some of the most common questions we get from our clients to help you better understand our programs, approach, and what to expect on your fitness journey.
+                        </p>
+                        <a class="btn btn-primary py-3 px-5" href="404.html">Ask AI Coach</a>
+                    </div>
+                    <div class="col-xl-6 wow fadeInRight" data-wow-delay="0.4s">
+                        <div class="h-100">
+                            <div class="accordion" id="accordionExample">
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header" id="headingOne">
+                                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                            <h6>Q: How do I get started?</h6>
+                                        </button>
+                                    </h2>
+                                    <div id="collapseOne" class="accordion-collapse collapse show active" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+                                        <div class="accordion-body">
+                                            A: Click Join Now or Get Started on the homepage, fill out a quick questionnaire, and we’ll guide you through your custom plan.
+
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header" id="headingTwo">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                           <h6> Q: Do I need a gym to build muscle?</h6>
+                                        </button>
+                                    </h2>
+                                    <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+                                        <div class="accordion-body">
+                                            A: No. While gym access helps, we also provide home-based muscle-building workouts using bodyweight or minimal equipment.
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header" id="headingThree">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                            <h6>Q:How often should I train to maintain my body?</h6>
+                                        </button>
+                                    </h2>
+                                    <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+                                        <div class="accordion-body">
+                                            A: Training 3–5 times a week is usually enough for maintenance. We help you build a schedule that fits your lifestyle and keeps you consistent.
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header" id="headingFour">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                                            <h6>Q:Can I switch between weight loss and muscle gain goals later?</h6>
+                                        </button>
+                                    </h2>
+                                    <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#accordionExample">
+                                        <div class="accordion-body">
+                                            A: Absolutely. Your plan can evolve as your goals change. Just let us know and we’ll adjust accordingly.
+                                        </div>
+                                    </div>
+                                </div>
+                                 <div class="accordion-item">
+                                    <h2 class="accordion-header" id="headingThree">
+                                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                            <h6>Q:Are your plans customized to my body type and goals?</h6>
+                                        </button>
+                                    </h2>
+                                    <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+                                        <div class="accordion-body">
+                                            A: Yes! Every program is tailored to your individual goals, fitness level, lifestyle, and available equipment.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+         </div>
+        <!-- FAQ End -->
+
+   <!-- Footer Start -->
+    <div class="container-fluid bg-white footer">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-md-6 col-lg-3 wow fadeIn" data-wow-delay="0.1s">
+                    <a href="index.html" class="d-inline-block mb-3">
+                        <h1 class="text-primary">FitForge</h1>
+                    </a>
+                    <p class="mb-0">Dedicated to promoting a healthier lifestyle, we provide trusted fitness tips, workout guides, and nutritional advice to help you achieve your goals.</p>
+                </div>
+                <div class="col-md-6 col-lg-3 wow fadeIn" data-wow-delay="0.5s">
+                    <h5 class="mb-4">Our Plans</h5>
+                    <a class="btn btn-link" href="fatloss.html">Weight Loss Plan</a>
+                    <a class="btn btn-link" href="musclegain.html">Muscle Gain Plan</a>
+                    <a class="btn btn-link" href="maintainplan.html">Body Maintenance Plan</a>
+                </div>
+                <div class="col-md-6 col-lg-3 wow fadeIn" data-wow-delay="0.7s">
+                    <h5 class="mb-4">Popular Link</h5>
+                    <a class="btn btn-link" href="about.html">About Us</a>
+                    <a class="btn btn-link" href="aicoach.html">AI Fitness Coach</a>
+                    <a class="btn btn-link" href="bmical.html">BMI Calculator</a>
+                    <a class="btn btn-link" href="plans.html">Plans</a>
+                    <a class="btn btn-link" href="blog.html">Blog <Article></Article></a>
+                </div>
+            </div>
+        </div>
+        <div class="container wow fadeIn" data-wow-delay="0.1s">
+            <div class="copyright">
+                <div class="row">
+                    <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                        &copy; <a class="border-bottom" href="#">FitForge</a>, All Right Reserved.
+
+                        <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
+                        <!-- Designed By <a class="border-bottom" href="https://htmlcodex.com">HTML Codex</a> -->
+                    </div>
+                    <div class="col-md-6 text-center text-md-end">
+                        <div class="footer-menu">
+                            <a href="index.html">Home</a>
+                            <a href="aicoach.html">Help</a>
+                            <a href="index.html">FAQs</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
